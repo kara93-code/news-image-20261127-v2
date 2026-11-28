@@ -62,7 +62,7 @@ FOOTF = load("DejaVuSans.ttf", 9)
 # Each drawn lead: region, source label, headline, summary, scene key.
 # Source labels: OFFICIAL / CONFIRMED / REPORTED / CLAIM.
 HERO_LEAD = {
-    "region": "AMERICAS",
+    "region": "N. AMERICA",
     "source": "CONFIRMED",
     "head": "Thanksgiving storm cuts power to 800,000",
     "sum": "1,000+ flights cancelled or delayed; New York postpones "
@@ -77,7 +77,7 @@ DRAWN = [
      "head": "Israel kills 10 in Gaza; Hamas weighs reply",
      "sum": "16 schoolchildren killed in Gaza this month.",
      "scene": "gaza"},
-    {"region": "EUROPE", "source": "CONFIRMED",
+    {"region": "W. EUROPE", "source": "CONFIRMED",
      "head": "Diesel tanker capsizes off Ibiza; one dead",
      "sum": "Cargo of up to 7,000 tonnes feared spilled.",
      "scene": "tanker"},
@@ -85,19 +85,19 @@ DRAWN = [
      "head": "Gukesh–Sindarov marathon ends in draw",
      "sum": "World Chess Championship Game 3 tied.",
      "scene": "chess"},
-    {"region": "EUROPE", "source": "OFFICIAL",
+    {"region": "W. EUROPE", "source": "OFFICIAL",
      "head": "UK net migration lowest since 1997",
      "sum": "Figures fall to a 28-year low.",
      "scene": "migration"},
-    {"region": "EUROPE", "source": "CONFIRMED",
+    {"region": "W. EUROPE", "source": "CONFIRMED",
      "head": "Depardieu to stand trial over 2018 rape claim",
      "sum": "French court orders trial of actor.",
      "scene": "court"},
-    {"region": "AMERICAS", "source": "REPORTED",
+    {"region": "N. AMERICA", "source": "REPORTED",
      "head": "Trump demands probe of 'FAKE' GDP figures",
      "sum": "Growth revised up to 4.3%.",
      "scene": "gdp"},
-    {"region": "AFRICA", "source": "REPORTED",
+    {"region": "W. AFRICA", "source": "REPORTED",
      "head": "300+ Russians killed backing Mali junta",
      "sum": "Moscow's Africa losses mount.",
      "scene": "mali"},
@@ -109,14 +109,14 @@ DRAWN = [
      "head": "NZ coalition keeps wafer-thin 67–131 majority",
      "sum": "Final election results confirmed.",
      "scene": "ballot"},
-    {"region": "AMERICAS", "source": "CLAIM",
+    {"region": "N. AMERICA", "source": "CLAIM",
      "head": "Musk: every US child gets two SpaceX shares",
      "sum": "Viral claim spreads online.",
      "scene": "rocket"},
-    {"region": "EUROPE", "source": "REPORTED",
-     "head": "Bulgaria backs €45B Ukraine aid",
-     "sum": "Refuses military funding, backs aid.",
-     "scene": "flag"},
+    {"region": "N. AMERICA", "source": "REPORTED",
+     "head": "CIA waterboarded more people, NYT reports",
+     "sum": "Files show a fourth detainee case at Salt Pit.",
+     "scene": "files"},
     {"region": "OCEANIA", "source": "OFFICIAL",
      "head": "Australia braces for severe bushfire season",
      "sum": "AFAC summer outlook released Friday.",
@@ -126,27 +126,27 @@ DRAWN = [
 # Text grid: (region, short headline). One line each, no summary.
 TEXTGRID = [
     ("OCEANIA", "Fire ants spread across Sydney"),
-    ("AMERICAS", "CIA waterboarded more people"),
+    ("W. AFRICA", "Niger attack kills 13 soldiers"),
     ("MIDDLE EAST", "Israel–Lebanon talks resume"),
-    ("EUROPE", "Turkey sets 2028 vote"),
-    ("ASIA", "Pakistan, Saudi, Turkey meet"),
-    ("AMERICAS", "Court to rule on Falklands oil"),
+    ("W. EUROPE", "AFP takes platform offline after hack"),
+    ("S. ASIA", "Pakistan, Saudi, Turkey meet"),
+    ("LAT. AMERICA", "Court to rule on Falklands oil"),
     ("MIDDLE EAST", "Saudis down missiles at capital"),
-    ("EUROPE", "Putin orders AI strategy rewrite"),
-    ("EUROPE", "Spain election: what's at stake"),
-    ("ASIA", "Japan tells Chinese ships to leave"),
-    ("AMERICAS", "FedEx jet misses Miami runway"),
-    ("ASIA", "Kim widens tactical nukes"),
-    ("AMERICAS", "Trump announces new tariffs"),
-    ("EUROPE", "UK calls 100,000 reservists up"),
-    ("EUROPE", "Zelenskyy warns of mass strike"),
-    ("EUROPE", "NATO staffer held in spy case"),
-    ("ASIA", "Sri Lanka mass grave reopens"),
-    ("ASIA", "Asian markets bet big on Nvidia"),
-    ("EUROPE", "Ukraine hits Russian airbase"),
-    ("AMERICAS", "Trabuco to run Brazil finance"),
-    ("EUROPE", "Russia funeral trade up 50%"),
-    ("ASIA", "Korea chief justice impeached"),
+    ("E. EUROPE", "Putin orders AI strategy rewrite"),
+    ("W. EUROPE", "Spain election: what's at stake"),
+    ("E. ASIA", "Japan tells Chinese ships to leave"),
+    ("N. AMERICA", "FedEx jet misses Miami runway"),
+    ("E. ASIA", "Kim widens tactical nukes"),
+    ("N. AMERICA", "Trump announces new tariffs"),
+    ("W. EUROPE", "UK calls 100,000 reservists up"),
+    ("E. EUROPE", "Zelenskyy warns of mass strike"),
+    ("W. EUROPE", "NATO staffer held in spy case"),
+    ("S. ASIA", "Sri Lanka mass grave reopens"),
+    ("E. ASIA", "Asian markets bet big on Nvidia"),
+    ("E. EUROPE", "Ukraine hits Russian airbase"),
+    ("LAT. AMERICA", "Trabuco to run Brazil finance"),
+    ("E. EUROPE", "Russia funeral trade up 50%"),
+    ("E. ASIA", "Korea chief justice impeached"),
 ]
 
 STATS = [
@@ -356,17 +356,25 @@ def scene_rocket(d, x, y, w, h):
                (x + 0.62 * w, y + 0.68 * h)], fill=OCHRE)
 
 
-def scene_flag(d, x, y, w, h):
+def scene_files(d, x, y, w, h):
+    """Declassified files: two paper sheets, redaction bars, one stamp."""
     d.rectangle([x, y, x + w, y + h], fill=BAND)
-    d.rectangle([x + 0.1 * w, y + 0.18 * h, x + 0.9 * w, y + 0.42 * h],
+    d.rectangle([x + 0.12 * w, y + 0.12 * h, x + 0.58 * w, y + 0.88 * h],
                 fill=PAPER, outline=INK)
-    d.rectangle([x + 0.1 * w, y + 0.42 * h, x + 0.9 * w, y + 0.66 * h],
-                fill=(0, 102, 51))
-    d.rectangle([x + 0.1 * w, y + 0.66 * h, x + 0.9 * w, y + 0.9 * h],
+    d.rectangle([x + 0.52 * w, y + 0.22 * h, x + 0.9 * w, y + 0.92 * h],
+                fill=PAPER, outline=INK)
+    for fy in (0.26, 0.4, 0.54):
+        d.line([x + 0.18 * w, y + fy * h, x + 0.52 * w, y + fy * h],
+               fill=SLATE, width=2)
+    d.rectangle([x + 0.18 * w, y + 0.66 * h, x + 0.52 * w, y + 0.76 * h],
+                fill=INK)
+    for fy in (0.36, 0.5):
+        d.line([x + 0.58 * w, y + fy * h, x + 0.84 * w, y + fy * h],
+               fill=SLATE, width=2)
+    d.rectangle([x + 0.58 * w, y + 0.62 * h, x + 0.84 * w, y + 0.72 * h],
                 fill=SIGNAL)
-    d.ellipse([x + 0.68 * w, y + 0.3 * h, x + 0.86 * w, y + 0.58 * h],
-              fill=OCHRE)
-    d.text((x + 0.71 * w, y + 0.36 * h), "€", font=BADGEF, fill=INK)
+    d.ellipse([x + 0.66 * w, y + 0.08 * h, x + 0.86 * w, y + 0.34 * h],
+              outline=SIGNAL, width=2)
 
 
 def scene_fire(d, x, y, w, h):
@@ -385,25 +393,25 @@ SCENES = {"storm": scene_storm, "gaza": scene_gaza, "tanker": scene_tanker,
           "chess": scene_chess, "migration": scene_migration,
           "court": scene_court, "gdp": scene_gdp, "mali": scene_mali,
           "jazan": scene_jazan, "ballot": scene_ballot,
-          "rocket": scene_rocket, "flag": scene_flag, "fire": scene_fire}
+          "rocket": scene_rocket, "files": scene_files, "fire": scene_fire}
 
 
 def draw_card(d, card, x, y, w, h):
     """One drawn lead card: scene on top, tag + badge, headline, sum."""
-    SCENES[card["scene"]](d, x, y, w, 50)
-    d.rectangle([x, y, x + w, y + 50], outline=INK, width=1)
-    ty = y + 56
+    SCENES[card["scene"]](d, x, y, w, 48)
+    d.rectangle([x, y, x + w, y + 48], outline=INK, width=1)
+    ty = y + 52
     d.text((x, ty), card["region"], font=TAGF, fill=SIGNAL)
     tag_w = d.textlength(card["region"], font=TAGF)
     badge(d, x + tag_w + 8, ty, card["source"])
     lines = wrap_text(d, card["head"], CARDT, w, limit=2)
-    ly = ty + 16
+    ly = ty + 15
     for line in lines:
         d.text((x, ly), line, font=CARDT, fill=INK)
-        ly += 17
+        ly += 16
     sums = wrap_text(d, card["sum"], CARDSUM, w, limit=1)
     if sums:
-        d.text((x, ty + 16 + 2 * 17), sums[0], font=CARDSUM, fill=SLATE)
+        d.text((x, ty + 15 + 2 * 16), sums[0], font=CARDSUM, fill=SLATE)
     d.line([x, y + h - 1, x + w, y + h - 1], fill=OCHRE, width=2)
 
 
@@ -415,16 +423,25 @@ def render():
     centre(d, 14, "THE WORLD IN ONE DAY", TITLE, INK)
     d.line([EDGE, 88, SIZE - EDGE, 88], fill=INK, width=2)
 
-    # Black date bar.
+    # Black date bar: date left, counts right.
     d.rectangle([EDGE, 94, SIZE - EDGE, 138], fill=INK)
-    centre(d, 102, "FRIDAY 27 NOVEMBER 2026", DATEF, PAPER)
+    d.text((EDGE + 16, 102), "FRIDAY 27 NOVEMBER 2026", font=DATEF,
+           fill=PAPER)
+    counts = "35 STORIES · 13 DRAWN LEADS · 10 REGIONS"
+    cw_counts = d.textlength(counts, font=STRIP)
+    d.text((SIZE - EDGE - 16 - cw_counts, 108), counts, font=STRIP,
+           fill=OCHRE)
 
-    # Red UTC strip.
-    centre(d, 144, "ALL EVENTS FIRST REPORTED 00:00–23:59 UTC  ·  "
-           "35 STORIES  ·  13 DRAWN LEADS  ·  7 REGIONS", STRIP, SIGNAL)
+    # UTC timeline strip: six timed events, all first reported 27 Nov.
+    centre(d, 144, "THE DAY IN UTC — 00:11 Argentina bars bank printing "
+           "money · 01:22 CIA files published · 02:14 Zelenskyy warns "
+           "of mass strike", STRIP, SIGNAL)
+    centre(d, 160, "01:41 NZ final count lands · 04:06 Niger attack "
+           "kills 13 soldiers · 04:34 Thanksgiving storm cuts power",
+           STRIP, SIGNAL)
 
     # Hero lead: scene left, text right.
-    hy, hh = 166, 132
+    hy, hh = 182, 126
     SCENES[HERO_LEAD["scene"]](d, EDGE, hy, 360, hh)
     d.rectangle([EDGE, hy, EDGE + 360, hy + hh], outline=INK, width=1)
     tx, tw = EDGE + 376, SPAN - 376
@@ -449,15 +466,15 @@ def render():
     # 12 drawn cards, 3 rows of 4.
     gap = 8
     cw = (SPAN - 3 * gap) // 4
-    ch = 126
-    cy0 = 314
+    ch = 122
+    cy0 = 324
     for i, card in enumerate(DRAWN):
         row, col = divmod(i, 4)
         draw_card(d, card, EDGE + col * (cw + gap), cy0 + row * (ch + gap),
                   cw, ch)
 
     # Black stat band.
-    sy0, sh = 708, 54
+    sy0, sh = 714, 52
     d.rectangle([EDGE, sy0, SIZE - EDGE, sy0 + sh], fill=INK)
     colw = SPAN // 6
     for i, (num, label) in enumerate(STATS):
@@ -472,23 +489,24 @@ def render():
             d.line([cx, sy0 + 6, cx, sy0 + sh - 6], fill=SLATE, width=1)
     centre(d, sy0 - 0, "", STATL, PAPER)
 
-    # DATE CHECK strip, red outline.
-    cy = 770
+    # DATE CHECK strip, red outline: two 26 Nov exclusions.
+    cy = 774
     d.rectangle([EDGE, cy, SIZE - EDGE, cy + 36], outline=SIGNAL, width=2)
     d.text((EDGE + 10, cy + 3),
            "DATE CHECK: Kuwait drone deaths (2 Italians) happened THU 26 NOV —",
            font=CHECKF, fill=SIGNAL)
     d.text((EDGE + 10, cy + 19),
-           "left out as a lead. All stories here were first reported Fri 27 Nov.",
+           "Bulgaria's €45B aid pledge was also Thu 26 Nov — both left out. "
+           "All stories here first reported Fri 27 Nov.",
            font=CHECKF, fill=INK)
 
     # 22-story text grid, 4 columns x 6 rows.
-    gy, row_h = 814, 28
+    gy, row_h = 818, 27
     for idx, (region, head) in enumerate(TEXTGRID):
         row, col = divmod(idx, 4)
         x = EDGE + col * (cw + gap)
         y = gy + row * row_h
-        colour = SIGNAL if region in ("MIDDLE EAST", "AFRICA") else NAVY
+        colour = SIGNAL if region in ("MIDDLE EAST", "W. AFRICA") else NAVY
         d.text((x, y), region, font=GRIDT, fill=colour)
         heads = wrap_text(d, head, GRIDH, cw, limit=1)
         if heads:
@@ -498,7 +516,7 @@ def render():
                    fill=(203, 196, 178), width=1)
 
     # Footer: sources + HOW SURE legend, one line.
-    fy = 986
+    fy = 984
     d.line([EDGE, fy, SIZE - EDGE, fy], fill=INK, width=2)
     centre(d, fy + 6,
            "Sources: Reuters · BBC · NYT · Guardian · AP · Al Jazeera · "

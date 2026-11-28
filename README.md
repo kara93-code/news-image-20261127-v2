@@ -59,16 +59,18 @@ own source label and one checkable number or name.
 - Footer: DejaVu Sans 9 slate
 
 **Layout concept (one sentence + wireframe).** One newspaper page:
-masthead + black date bar + red UTC strip, a full-width hero lead,
-three rows of four drawn lead cards, a black stat band, a red-outlined
-DATE CHECK strip, then a 4-column text grid of 22 more stories, then
-a sources footer with the HOW SURE legend.
+masthead + black date bar (date left, counts right) + a two-line
+UTC timeline strip, a full-width hero lead, three rows of four drawn
+lead cards, a black stat band, a red-outlined DATE CHECK strip, then
+a 4-column text grid of 22 more stories, then a sources footer with
+the HOW SURE legend.
 
 ```
 +--------------------------------------------------+
 | THE WORLD IN ONE DAY                             |
 |########## FRIDAY 27 NOVEMBER 2026 · 35 STORIES ##|
-| ALL EVENTS FIRST REPORTED 00:00-23:59 UTC (red)  |
+| THE DAY IN UTC: 00:11 ... 01:22 ... 02:14 ...    |
+| 04:06 ... 04:34 ... 01:41 ... (red, two lines)   |
 +--------------------------------------------------+
 | [HERO SCENE storm] | STORM headline + WHY IT MATTERS |
 +--------------------------------------------------+
@@ -112,26 +114,39 @@ rape claim (CONFIRMED); Trump demands probe of 'FAKE' GDP figures
 (REPORTED); 300+ Russians killed backing Mali junta (REPORTED);
 Jazan refinery hit, Nepali worker killed (REPORTED); NZ coalition
 keeps wafer-thin 67–131 majority (OFFICIAL); Musk: every US child
-gets two SpaceX shares (CLAIM); Bulgaria backs €45B Ukraine aid
-(REPORTED); Australia braces for severe bushfire season (OFFICIAL).
+gets two SpaceX shares (CLAIM); CIA waterboarded more people,
+NYT reports (REPORTED — NYT published 01:22 UTC 27 Nov);
+Australia braces for severe bushfire season (OFFICIAL).
 
-Text grid (22): Sydney fire ants; CIA waterboarded more people;
-Israel–Lebanon talks resume; Turkey sets 2028 vote; Islamabad
-trilateral; Falklands oil court case; Saudis down missiles; Putin
-AI strategy rewrite; Spain election; Japan–China waters; FedEx
-Miami runway miss; Kim widens tactical nukes; Trump tariffs; UK
-100,000 reservists; Zelenskyy mass-strike warning; NATO spy case;
-Sri Lanka mass grave; Asia Nvidia bet; Volgograd airbase hit;
-Trabuco to run Brazil finance; Russia funeral trade up 50%;
-Korea chief justice impeachment.
+Text grid (22): Sydney fire ants; Niger attack kills 13 soldiers
+(first reported 04:06 UTC 27 Nov); Israel–Lebanon talks resume;
+AFP takes platform offline after cyberattack (first reported
+01:07 UTC 27 Nov); Islamabad trilateral; Falklands oil court
+case; Saudis down missiles; Putin AI strategy rewrite; Spain
+election; Japan–China waters; FedEx Miami runway miss; Kim
+widens tactical nukes; Trump tariffs; UK 100,000 reservists;
+Zelenskyy mass-strike warning; NATO spy case; Sri Lanka mass
+grave; Asia Nvidia bet; Volgograd airbase hit; Trabuco to run
+Brazil finance; Russia funeral trade up 50%; Korea chief
+justice impeachment.
 
 Counts re-verified from the file: 13 drawn + 22 text = 35.
-AMERICAS 8, EUROPE 12, MIDDLE EAST 4, AFRICA 1, ASIA 6,
-OCEANIA 3, SPORT 1. Regions on the page: 7 tags.
+N. AMERICA 6, LAT. AMERICA 2, W. EUROPE 7, E. EUROPE 4,
+MIDDLE EAST 4, W. AFRICA 2, S. ASIA 2, E. ASIA 4, OCEANIA 3,
+SPORT 1. Regions on the page: 10 granular tags.
 
-**DATE CHECK (printed on the image).** "The Kuwait drone deaths
-(2 Italians) happened THU 26 NOV, not Fri 27 Nov. Left out as a
-lead. Every story here was first reported Fri 27 Nov 2026."
+**DATE CHECK (printed on the image).** "Kuwait drone deaths
+(2 Italians) happened THU 26 NOV — left out as a lead.
+Bulgaria's €45B aid pledge was also Thu 26 Nov — both left out.
+All stories here first reported Fri 27 Nov."
+
+**THE DAY IN UTC (printed on the image, in time order).** 00:11
+Argentina bars bank printing money · 01:22 CIA files published ·
+01:41 NZ final count lands · 02:14 Zelenskyy warns of mass strike ·
+04:06 Niger attack kills 13 soldiers · 04:34 Thanksgiving storm
+cuts power. (Times from the day's wire summaries: Argentina,
+CIA/NYT, Zelenskyy, Niger, storm and NZ first reported at those
+UTC times on 27 Nov.)
 
 **THE DAY IN NUMBERS (printed on the image).** 800,000+ without
 power · 1,000+ flights cancelled or delayed · 100th Macy's parade,
@@ -147,6 +162,19 @@ Revision 1 (28 Nov, after first render): ballot scene lost its
 overlapping "67–131" label; storm clouds separated so they read as
 four clouds, not one slab; stat label shortened to "Macy's parade
 postponed, a first" so it wraps cleanly in two lines.
+
+Revision 2 (28 Nov, specialist verdict PERBAIKI): Bulgaria lead
+was a 26 Nov story (Radev, Brussels, 26 Nov) — replaced by the CIA
+waterboarding lead, first reported 27 Nov 01:22 UTC (NYT), with a
+new "files" scene; Bulgaria added to DATE CHECK as the second
+26 Nov exclusion. Turkey 2028 vote (Reuters, 26 Nov) also left the
+text grid, replaced by the AFP cyberattack story (01:07 UTC 27 Nov);
+the CIA's old text-grid slot went to the Niger attack (04:06 UTC
+27 Nov). Added a two-line UTC timeline strip with six timed
+27 Nov events. Region tags split granular (N./LAT. AMERICA,
+W./E. EUROPE, W. AFRICA, S./E. ASIA, MIDDLE EAST, OCEANIA,
+SPORT): 7 → 10 regions, counts moved onto the black date bar.
+Total stays 35 stories / 13 drawn leads.
 
 ## Build
 
