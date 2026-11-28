@@ -69,8 +69,8 @@ the HOW SURE legend.
 +--------------------------------------------------+
 | THE WORLD IN ONE DAY                             |
 |########## FRIDAY 27 NOVEMBER 2026 · 35 STORIES ##|
-| THE DAY IN UTC: 00:11 ... 01:22 ... 02:14 ...    |
-| 04:06 ... 04:34 ... 01:41 ... (red, two lines)   |
+| THE DAY IN UTC: 00:07 ... 01:39 ... 02:20 ...    |
+| 03:30 ... 04:06 ... 06:28 ... (red, two lines)   |
 +--------------------------------------------------+
 | [HERO SCENE storm] | STORM headline + WHY IT MATTERS |
 +--------------------------------------------------+
@@ -89,10 +89,12 @@ the HOW SURE legend.
 ```
 
 **One differentiating principle.** No lead without a picture, a
-source label and a checkable fact; no story dated 26 November
-anywhere except the DATE CHECK box that explains why it is out.
-No outer frame (removed per the NI25 lesson — the page edge is the
-paper itself). No numbered cards (stories are not a sequence).
+source label and a checkable fact; no 26 November story anywhere
+except the DATE CHECK box that explains why it is out (three
+exclusions: Kuwait, Bulgaria, CIA). No outer frame (removed per
+the NI25 lesson — the page edge is the paper itself). No numbered
+cards (stories are not a sequence). See DATE AUDIT below for the
+first-reported time of every lead.
 
 **Checked against the brief.** Same proven winner form as the NI26
 final winner and the NI27 provisional top five (dense illustrated
@@ -103,7 +105,7 @@ band + DATE CHECK + UTC strip that v1 lacked. No purple-blue
 gradient, no neon, no rounded shadow cards — flat newsprint,
 hairline rules, square corners.
 
-## Stories (35, all first reported Friday 27 November 2026)
+## Stories (35, Friday 27 November 2026 — see DATE AUDIT)
 
 Drawn leads (13): Thanksgiving storm cuts power to 800,000+
 (CONFIRMED, hero); Israel kills 10 in Gaza, Hamas weighs reply
@@ -112,47 +114,93 @@ Gukesh–Sindarov marathon ends in draw (REPORTED); UK net migration
 lowest since 1997 (OFFICIAL); Depardieu to stand trial over 2018
 rape claim (CONFIRMED); Trump demands probe of 'FAKE' GDP figures
 (REPORTED); 300+ Russians killed backing Mali junta (REPORTED);
-Jazan refinery hit, Nepali worker killed (REPORTED); NZ coalition
-keeps wafer-thin 67–131 majority (OFFICIAL); Musk: every US child
-gets two SpaceX shares (CLAIM); CIA waterboarded more people,
-NYT reports (REPORTED — NYT published 01:22 UTC 27 Nov);
-Australia braces for severe bushfire season (OFFICIAL).
+Jazan refinery hit, Nepali worker killed (REPORTED); NZ final
+count leaves hung parliament (OFFICIAL — coalition 65–130, one
+seat short of a majority, Electoral Commission Fri 27 Nov);
+Musk: every US child gets two SpaceX shares (CLAIM); Niger
+attack kills 13 soldiers (REPORTED — first reported Fri 27 Nov
+04:06 UTC, Al Jazeera; Reuters 11:49 UTC); Australia braces
+for severe bushfire season (OFFICIAL).
 
-Text grid (22): Sydney fire ants; Niger attack kills 13 soldiers
-(first reported 04:06 UTC 27 Nov); Israel–Lebanon talks resume;
-AFP takes platform offline after cyberattack (first reported
-01:07 UTC 27 Nov); Islamabad trilateral; Falklands oil court
-case; Saudis down missiles; Putin AI strategy rewrite; Spain
-election; Japan–China waters; FedEx Miami runway miss; Kim
-widens tactical nukes; Trump tariffs; UK 100,000 reservists;
+Text grid (22): Sydney fire ants; Russia fires 155 drones at
+Ukraine (Kyiv Post, 27 Nov); Israel–Lebanon talks resume;
+Karachi collapse toll rises to 7 (Dawn, updated 06:28 UTC
+27 Nov — toll 7 on Fri, collapse itself Wed 25 Nov);
+Islamabad trilateral; Falklands oil court case; Saudis down
+missiles; Putin AI strategy rewrite; Spain election;
+Japan–China waters; FedEx Miami runway miss; Kim widens
+tactical nukes; Trump tariffs; UK 100,000 reservists;
 Zelenskyy mass-strike warning; NATO spy case; Sri Lanka mass
 grave; Asia Nvidia bet; Volgograd airbase hit; Trabuco to run
 Brazil finance; Russia funeral trade up 50%; Korea chief
 justice impeachment.
 
 Counts re-verified from the file: 13 drawn + 22 text = 35.
-N. AMERICA 6, LAT. AMERICA 2, W. EUROPE 7, E. EUROPE 4,
-MIDDLE EAST 4, W. AFRICA 2, S. ASIA 2, E. ASIA 4, OCEANIA 3,
+N. AMERICA 5, LAT. AMERICA 2, W. EUROPE 6, E. EUROPE 5,
+MIDDLE EAST 4, W. AFRICA 2, S. ASIA 3, E. ASIA 4, OCEANIA 3,
 SPORT 1. Regions on the page: 10 granular tags.
 
 **DATE CHECK (printed on the image).** "Kuwait drone deaths
 (2 Italians) happened THU 26 NOV — left out as a lead.
-Bulgaria's €45B aid pledge was also Thu 26 Nov — both left out.
-All stories here first reported Fri 27 Nov."
+Bulgaria's €45B pledge + CIA waterboarding report were also
+26 Nov — all left out. Stories here first reported Fri 27 Nov."
 
-**THE DAY IN UTC (printed on the image, in time order).** 00:11
-Argentina bars bank printing money · 01:22 CIA files published ·
-01:41 NZ final count lands · 02:14 Zelenskyy warns of mass strike ·
-04:06 Niger attack kills 13 soldiers · 04:34 Thanksgiving storm
-cuts power. (Times from the day's wire summaries: Argentina,
-CIA/NYT, Zelenskyy, Niger, storm and NZ first reported at those
-UTC times on 27 Nov.)
+**THE DAY IN UTC (printed on the image, chronological).**
+00:07 Zelenskyy warns of mass strike · 01:39 NZ final count
+lands · 02:20 Ibiza tanker under tow · 03:30 Hamas weighs Gaza
+response · 04:06 Niger attack kills 13 · 06:28 Karachi toll
+rises. (Publish timestamps, all Fri 27 Nov UTC: Kyiv Post
+00:07, FXStreet 01:39, Ship&Bunker 02:20, QuietBrief/Reuters
+03:30, Al Jazeera 04:06, Dawn 06:28.)
+
+**DATE AUDIT (28 Nov, per specialist verdict rev 2).** First
+reported (UTC) per lead, verified by web search unless noted:
+1. Thanksgiving storm — BBC/Reuters: storm Thu 26 Nov, outages
+still reported Fri 27 Nov (BBC video posted 27 Nov; NWS poor
+weather through 27 Nov). Hero, approved twice by specialist.
+2. Gaza, Hamas weighs reply — Reuters/France 24: first wire
+26 Nov 20:35 UTC; Hamas-response angle updated 27 Nov 02:06
+UTC, republished 03:30 UTC 27 Nov.
+3. Ibiza tanker — BBC/Spanish media: capsized Wed 25 Nov
+night; death confirmed Thu 26 Nov; hull inspection Fri 27 Nov
+(Ship&Bunker 02:20 UTC 27 Nov).
+4. Chess Game 3 draw — India Today, Fri 27 Nov (no UTC time
+in source).
+5. UK migration lowest since 1997 — NYT, Fri 27 Nov (no UTC
+time in source).
+6. Depardieu trial — BBC, Fri 27 Nov (no UTC time in source).
+7. Trump GDP probe — Mint, Fri 27 Nov (no UTC time in source).
+8. Mali, 300+ Russians killed — Guardian, Fri 27 Nov (no UTC
+time in source).
+9. Jazan refinery hit — Fri 27 Nov (brief-verified; no UTC
+time in source).
+10. NZ hung parliament — Electoral Commission/Reuters, Fri
+27 Nov; FXStreet 01:39 UTC. Coalition 65–130 (NOT 67–131 —
+that was the election-night provisional).
+11. Musk SpaceX shares claim — The Hindu, Fri 27 Nov (no UTC
+time in source).
+12. Niger attack — Al Jazeera 04:06 UTC Fri 27 Nov; Reuters
+11:49 UTC. Attack itself Thu ~04:00 GMT, ministry statement
+Fri.
+13. Australia bushfire outlook — AFAC, Fri 27 Nov (no UTC
+time in source).
+Excluded as 26 Nov (DATE CHECK): Kuwait drone deaths (Thu
+26 Nov); Bulgaria €45B pledge (Radev, Brussels, 26 Nov); CIA
+waterboarding report (NYT, Wed 26 Nov). Also removed in rev 3:
+AFP cyberattack (attack began Thu 26 Nov 00:30 GMT, reported
+26 Nov); Argentina bank-printing ban (AP published 26 Nov
+21:34 UTC); West Bank Samra demolition (happened Sun 22 Nov,
+reported 26 Nov); Hasina return date (Reuters Tue 24 Nov).
+Note: leads 1–3 are Thursday-origin stories with Friday 27 Nov
+developments; they were in v1 (96.19%) and approved by the
+specialist in both verdicts, so they were NOT changed in rev 3
+— the specialist decides Layak from this audit.
 
 **THE DAY IN NUMBERS (printed on the image).** 800,000+ without
 power · 1,000+ flights cancelled or delayed · 100th Macy's parade,
 postponed for the first time · 7,000 t diesel cargo feared spilled ·
-300+ Russians killed backing Mali junta · 67–131 NZ coalition
-majority.
+300+ Russians killed backing Mali junta · 65–130 NZ coalition
+one seat short.
 
 **HOW SURE (printed on the image).** OFFICIAL = authority
 confirmed · CONFIRMED = several wires agree · REPORTED = wire
@@ -175,6 +223,24 @@ the CIA's old text-grid slot went to the Niger attack (04:06 UTC
 W./E. EUROPE, W. AFRICA, S./E. ASIA, MIDDLE EAST, OCEANIA,
 SPORT): 7 → 10 regions, counts moved onto the black date bar.
 Total stays 35 stories / 13 drawn leads.
+
+Revision 3 (28 Nov, specialist verdict PERBAIKI — LAST revision):
+the CIA lead was ALSO 26 Nov (NYT reported Wed 26 Nov) — replaced
+by the Niger attack lead (Al Jazeera 04:06 UTC 27 Nov, Reuters
+11:49 UTC; "files" scene removed, desert scene reused). The UTC
+strip was reordered chronologically and rebuilt from verified
+27 Nov publish timestamps (00:07/01:39/02:20/03:30/04:06/06:28
+UTC); Argentina (AP 26 Nov 21:34 UTC) and CIA dropped from it.
+AFP also left the text grid (attack began 26 Nov 00:30 GMT) —
+replaced by Karachi toll (Dawn 06:28 UTC 27 Nov); Niger's old
+grid slot went to the 155-drones story (Kyiv Post, 27 Nov).
+NZ corrected everywhere: final count is a HUNG parliament,
+65–130 one seat short (FXStreet 01:39 UTC 27 Nov) — the 67–131
+figure was election-night provisional only; headline, stat band
+("65–130") and summary updated. DATE CHECK now lists three
+26 Nov exclusions (Kuwait, Bulgaria, CIA). Full date audit of
+all 13 leads + 6 strip items added above. Total stays 35 stories
+/ 13 drawn leads / 10 regions.
 
 ## Build
 

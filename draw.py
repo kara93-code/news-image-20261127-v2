@@ -106,17 +106,17 @@ DRAWN = [
      "sum": "Fire after strike on Saudi plant.",
      "scene": "jazan"},
     {"region": "OCEANIA", "source": "OFFICIAL",
-     "head": "NZ coalition keeps wafer-thin 67–131 majority",
-     "sum": "Final election results confirmed.",
+     "head": "NZ final count leaves hung parliament",
+     "sum": "Coalition 65–130, one seat short.",
      "scene": "ballot"},
     {"region": "N. AMERICA", "source": "CLAIM",
      "head": "Musk: every US child gets two SpaceX shares",
      "sum": "Viral claim spreads online.",
      "scene": "rocket"},
-    {"region": "N. AMERICA", "source": "REPORTED",
-     "head": "CIA waterboarded more people, NYT reports",
-     "sum": "Files show a fourth detainee case at Salt Pit.",
-     "scene": "files"},
+    {"region": "W. AFRICA", "source": "REPORTED",
+     "head": "Niger attack kills 13 soldiers",
+     "sum": "Islamic State claims Sanam ambush.",
+     "scene": "mali"},
     {"region": "OCEANIA", "source": "OFFICIAL",
      "head": "Australia braces for severe bushfire season",
      "sum": "AFAC summer outlook released Friday.",
@@ -126,9 +126,9 @@ DRAWN = [
 # Text grid: (region, short headline). One line each, no summary.
 TEXTGRID = [
     ("OCEANIA", "Fire ants spread across Sydney"),
-    ("W. AFRICA", "Niger attack kills 13 soldiers"),
+    ("E. EUROPE", "Russia fires 155 drones at Ukraine"),
     ("MIDDLE EAST", "Israel–Lebanon talks resume"),
-    ("W. EUROPE", "AFP takes platform offline after hack"),
+    ("S. ASIA", "Karachi collapse toll rises to 7"),
     ("S. ASIA", "Pakistan, Saudi, Turkey meet"),
     ("LAT. AMERICA", "Court to rule on Falklands oil"),
     ("MIDDLE EAST", "Saudis down missiles at capital"),
@@ -155,7 +155,7 @@ STATS = [
     ("100th", "Macy's parade postponed, a first"),
     ("7,000 t", "diesel cargo feared spilled"),
     ("300+", "Russians killed backing Mali junta"),
-    ("67–131", "NZ coalition majority, final"),
+    ("65–130", "NZ coalition one seat short, final"),
 ]
 
 
@@ -356,27 +356,6 @@ def scene_rocket(d, x, y, w, h):
                (x + 0.62 * w, y + 0.68 * h)], fill=OCHRE)
 
 
-def scene_files(d, x, y, w, h):
-    """Declassified files: two paper sheets, redaction bars, one stamp."""
-    d.rectangle([x, y, x + w, y + h], fill=BAND)
-    d.rectangle([x + 0.12 * w, y + 0.12 * h, x + 0.58 * w, y + 0.88 * h],
-                fill=PAPER, outline=INK)
-    d.rectangle([x + 0.52 * w, y + 0.22 * h, x + 0.9 * w, y + 0.92 * h],
-                fill=PAPER, outline=INK)
-    for fy in (0.26, 0.4, 0.54):
-        d.line([x + 0.18 * w, y + fy * h, x + 0.52 * w, y + fy * h],
-               fill=SLATE, width=2)
-    d.rectangle([x + 0.18 * w, y + 0.66 * h, x + 0.52 * w, y + 0.76 * h],
-                fill=INK)
-    for fy in (0.36, 0.5):
-        d.line([x + 0.58 * w, y + fy * h, x + 0.84 * w, y + fy * h],
-               fill=SLATE, width=2)
-    d.rectangle([x + 0.58 * w, y + 0.62 * h, x + 0.84 * w, y + 0.72 * h],
-                fill=SIGNAL)
-    d.ellipse([x + 0.66 * w, y + 0.08 * h, x + 0.86 * w, y + 0.34 * h],
-              outline=SIGNAL, width=2)
-
-
 def scene_fire(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=CLOUD)
     d.ellipse([x + 0.68 * w, y + 0.08 * h, x + 0.9 * w, y + 0.36 * h],
@@ -393,7 +372,7 @@ SCENES = {"storm": scene_storm, "gaza": scene_gaza, "tanker": scene_tanker,
           "chess": scene_chess, "migration": scene_migration,
           "court": scene_court, "gdp": scene_gdp, "mali": scene_mali,
           "jazan": scene_jazan, "ballot": scene_ballot,
-          "rocket": scene_rocket, "files": scene_files, "fire": scene_fire}
+          "rocket": scene_rocket, "fire": scene_fire}
 
 
 def draw_card(d, card, x, y, w, h):
@@ -432,12 +411,14 @@ def render():
     d.text((SIZE - EDGE - 16 - cw_counts, 108), counts, font=STRIP,
            fill=OCHRE)
 
-    # UTC timeline strip: six timed events, all first reported 27 Nov.
-    centre(d, 144, "THE DAY IN UTC — 00:11 Argentina bars bank printing "
-           "money · 01:22 CIA files published · 02:14 Zelenskyy warns "
-           "of mass strike", STRIP, SIGNAL)
-    centre(d, 160, "01:41 NZ final count lands · 04:06 Niger attack "
-           "kills 13 soldiers · 04:34 Thanksgiving storm cuts power",
+    # UTC timeline strip: six timed events, all first reported 27 Nov
+    # (publish timestamps: Kyiv Post 00:07, FXStreet 01:39,
+    # Ship&Bunker 02:20, QuietBrief 03:30, Al Jazeera 04:06, Dawn 06:28).
+    centre(d, 144, "THE DAY IN UTC — 00:07 Zelenskyy warns of mass "
+           "strike · 01:39 NZ final count lands · 02:20 Ibiza tanker "
+           "under tow", STRIP, SIGNAL)
+    centre(d, 160, "03:30 Hamas weighs Gaza response · 04:06 Niger "
+           "attack kills 13 · 06:28 Karachi toll rises",
            STRIP, SIGNAL)
 
     # Hero lead: scene left, text right.
@@ -496,8 +477,8 @@ def render():
            "DATE CHECK: Kuwait drone deaths (2 Italians) happened THU 26 NOV —",
            font=CHECKF, fill=SIGNAL)
     d.text((EDGE + 10, cy + 19),
-           "Bulgaria's €45B aid pledge was also Thu 26 Nov — both left out. "
-           "All stories here first reported Fri 27 Nov.",
+           "Bulgaria's €45B pledge + CIA waterboarding report were also "
+           "26 Nov — all left out. Stories here first reported Fri 27 Nov.",
            font=CHECKF, fill=INK)
 
     # 22-story text grid, 4 columns x 6 rows.
